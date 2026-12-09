@@ -38,7 +38,10 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
-  scroll-padding-top: 108px;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
 }
 
 body {
@@ -1415,7 +1418,8 @@ h4 {
 
 .portrait {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 3;
+  max-height: 340px;
   overflow: hidden;
   container-type: inline-size;
   background:
