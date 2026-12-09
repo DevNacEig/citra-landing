@@ -42,7 +42,7 @@ const founders = [
 
 export function Founders() {
   const { t } = useLanguage();
-  const custom = SITE_CONFIG.useCustomAssets;
+  const custom = SITE_CONFIG.useFounderPhotos;
 
   return (
     <section id="nosotras" className="scroll-mt-24 py-20 md:py-32">
@@ -100,7 +100,7 @@ export function Founders() {
                       src={assetPath(founder.src)}
                       alt={t(founder.altKey)}
                       loading="lazy"
-                      className="absolute inset-0 z-[1] h-full w-full object-cover object-[center_24%]"
+                      className="absolute inset-0 z-[1] h-full w-full object-cover object-top"
                     />
                     <div
                       className="absolute inset-x-0 bottom-0 z-[1] h-1/3 bg-gradient-to-t from-ink/35 to-transparent"

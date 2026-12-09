@@ -32,9 +32,9 @@ npx tsc --noEmit
 
 ## Configuración
 
-- `src/config/site.ts`: nombre, tagline, canales opcionales y `useCustomAssets`.
+- `src/config/site.ts`: nombre, tagline, canales opcionales, `useCustomAssets` (showcases) y `useFounderPhotos` (retratos reales).
 - `src/i18n/translations.ts`: diccionario tipado ES / EN / PT. La preferencia se guarda en `localStorage`.
-- `public/assets/`: retratos WebP y mockups reutilizados de la V1. Con `useCustomAssets: false` no se renderizan `<img>` ni se hacen requests a esos archivos.
+- `public/assets/`: retratos WebP y mockups reutilizados de la V1. Con `useCustomAssets: false` los showcases siguen siendo interactivos; `useFounderPhotos: true` muestra los retratos reales de Dani y Fer.
 - La V1 permanece en `main`; esta rama reemplaza el frontend por React y no modifica esa rama.
 
 ## Formulario

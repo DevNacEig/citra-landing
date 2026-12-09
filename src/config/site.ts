@@ -1,7 +1,8 @@
 export const SITE_CONFIG = {
   studioName: "CITRA.",
   studioTagline: "STUDIO",
-  useCustomAssets: false, // En false usa las composiciones interactivas y retratos tipográficos; en true carga public/assets/*.webp
+  useCustomAssets: false, // En false usa las composiciones interactivas; en true carga los mockups WebP
+  useFounderPhotos: true, // Fotos reales de Dani y Fer en public/assets (no afecta los showcases)
   web3formsKey: import.meta.env.VITE_WEB3FORMS_KEY || "__WEB3FORMS_ACCESS_KEY__",
   contactEmail: "",
   whatsappNumber: "",

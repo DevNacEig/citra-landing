@@ -27,7 +27,7 @@ export function Preloader() {
       /* no-op */
     }
     document.body.style.overflow = "hidden";
-    const timer = window.setTimeout(() => setLeaving(true), 700);
+    const timer = window.setTimeout(() => setLeaving(true), 1700);
     return () => {
       window.clearTimeout(timer);
       document.body.style.overflow = "";

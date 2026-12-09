@@ -10,7 +10,7 @@ Landing one-page React para el estudio CITRA. La V1 estática vive intacta en `m
 - `src/i18n/translations.ts`: diccionario tipado es/en/pt (completo).
 - `src/context/LanguageContext.tsx`: idioma, localStorage, `lang` del documento y título/meta.
 - `src/components/`: Preloader, Navbar, Hero, Differentiators, Services, StudyShowcases, Modalities, Founders, ContactSection, Footer.
-- `public/assets/`: WebP de V1; solo se cargan con `useCustomAssets: true`.
+- `public/assets/`: WebP de V1. `useFounderPhotos: true` carga los retratos; `useCustomAssets: true` reemplaza los showcases interactivos por los mockups.
 
 ## Reglas
 
