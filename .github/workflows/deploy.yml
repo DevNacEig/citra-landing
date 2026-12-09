@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy V2 to GitHub Pages
 
 on:
   push:
@@ -21,32 +21,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Inject Web3Forms key if configured
+      - name: Install and build
         env:
-          WEB3FORMS_ACCESS_KEY: ${{ secrets.WEB3FORMS_ACCESS_KEY }}
-        run: |
-          if [ -n "$WEB3FORMS_ACCESS_KEY" ]; then
-            python3 - <<'PY'
-          import os
-          import pathlib
-
-          path = pathlib.Path("app.js")
-          source = path.read_text(encoding="utf-8")
-          key = os.environ["WEB3FORMS_ACCESS_KEY"]
-          path.write_text(source.replace("__WEB3FORMS_ACCESS_KEY__", key), encoding="utf-8")
-          print("Web3Forms key injected at build time.")
-          PY
-          else
-            echo "WEB3FORMS_ACCESS_KEY is not set: demo mode stays active."
-          fi
+          VITE_WEB3FORMS_KEY: ${{ secrets.WEB3FORMS_ACCESS_KEY }}
+        run: npm ci && npm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "./dist"
 
   deploy:
     environment:

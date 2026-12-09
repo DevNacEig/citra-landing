@@ -1,24 +1,26 @@
-# CITRA. — contexto del proyecto
+# CITRA. — V2 (rama v2-react)
 
-Landing one-page estática para un estudio de diseño, branding y marketing 360° (Buenos Aires / Barcelona, lanzamiento 2027). Sin build, sin frameworks, sin dependencias npm.
+Landing one-page React para el estudio CITRA. La V1 estática vive intacta en `main`; esta rama es la V2 con Vite, React, TypeScript, Tailwind v4 y Motion.
 
-## Archivos
+## Stack y archivos
 
-- `index.html`: estructura y copy base en español.
-- `styles.css`: tokens, layout, composiciones visuales CSS/SVG, responsive y reduced motion.
-- `i18n.js`: diccionarios es/en/pt. Default `es`.
-- `app.js`: `SITE_CONFIG`, idioma, menú mobile, scroll reveal, assets opcionales y formulario.
-- `assets/`: retratos WebP y mockups para el modo `useCustomAssets`.
+- `vite.config.ts`: `base: "./"`, plugin React y `@tailwindcss/vite`.
+- `src/index.css`: `@import "tailwindcss"`, tokens en `@theme` y CSS de auras/marquee/mockups/retratos.
+- `src/config/site.ts`: `SITE_CONFIG` y helper de assets.
+- `src/i18n/translations.ts`: diccionario tipado es/en/pt (completo).
+- `src/context/LanguageContext.tsx`: idioma, localStorage, `lang` del documento y título/meta.
+- `src/components/`: Preloader, Navbar, Hero, Differentiators, Services, StudyShowcases, Modalities, Founders, ContactSection, Footer.
+- `public/assets/`: WebP de V1; solo se cargan con `useCustomAssets: true`.
 
-## Reglas que no se deben romper
+## Reglas
 
 - No agregar portfolio, casos, testimonios, precios numéricos ni menciones de IA.
-- Copy español con voseo; todo texto visible debe estar en los tres idiomas.
-- `useCustomAssets: false` por default: nada de `<img>` apuntando a `assets/` hasta activarlo.
-- El reveal solo oculta con `html.js-ready` y respeta `prefers-reduced-motion`.
-- Sin secretos en el repo. La Access Key de Web3Forms llega por `secrets.WEB3FORMS_ACCESS_KEY` en deploy.
-- Formulario: validación accesible, honeypot, POST JSON a Web3Forms o modo demo con 500 ms.
+- Copy ES con voseo; todo texto visible debe existir en los tres idiomas.
+- Secciones `#servicios`, `#modalidades`, `#nosotras`, `#contacto` con 96px de scroll margin.
+- Retratos `aspect-[4/3] max-h-[340px]`.
+- Formulario demo sin `VITE_WEB3FORMS_KEY`; envío real solo si la clave existe.
+- Sin secretos en el repo. La clave de Web3Forms se inyecta en build desde GitHub Actions.
 
 ## Verificación
 
-Servir con `python3 -m http.server 3000` y probar 1440 px + 375 px: sin scroll horizontal, sin 404 en consola, idiomas completos, formulario con leyenda de 48 horas y canales vacíos ocultos.
+`npx tsc --noEmit`, `npm run build`, preview en 1440/1024/768/375, sin scroll horizontal ni 404 con assets apagados, y formulario ES/EN/PT.
