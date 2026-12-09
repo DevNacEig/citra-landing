@@ -396,7 +396,8 @@ function initContactForm() {
     form.hidden = true;
     if (success) {
       success.hidden = false;
-      success.focus();
+      success.focus({ preventScroll: true });
+      success.scrollIntoView({ block: 'center' });
     }
     form.reset();
     clearAllErrors();
