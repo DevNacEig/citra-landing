@@ -67,7 +67,7 @@ export function StudyShowcases() {
         customAlt={t("visuals.alt1")}
       >
         <motion.div
-          className="visual-frame visual-frame--branding"
+          className="visual-frame visual-frame--branding" aria-hidden="true"
           onHoverStart={() => setBrandingHover(true)}
           onHoverEnd={() => setBrandingHover(false)}
         >
@@ -143,7 +143,7 @@ export function StudyShowcases() {
         customSrc="assets/mockup-stand.webp"
         customAlt={t("visuals.alt2")}
       >
-        <div className="visual-frame visual-frame--stand">
+        <div className="visual-frame visual-frame--stand" aria-hidden="true">
           <svg className="stand-svg" viewBox="0 0 400 300" aria-hidden="true">
             <defs>
               <linearGradient id="stand-wall-v2" x1="0" y1="0" x2="0" y2="1">
@@ -157,8 +157,6 @@ export function StudyShowcases() {
               d="M62 72 L110 44 L110 218 L62 244 Z"
               fill="#FFFFFF"
               opacity=".34"
-              stroke="#141312"
-              strokeOpacity=".14"
             />
             <rect
               x="62"
@@ -166,8 +164,6 @@ export function StudyShowcases() {
               width="236"
               height="172"
               fill="url(#stand-wall-v2)"
-              stroke="#141312"
-              strokeOpacity=".14"
             />
             <rect x="56" y="50" width="248" height="26" fill="#141312" />
             <text
@@ -227,14 +223,10 @@ export function StudyShowcases() {
             <path
               d="M78 206 L268 206 L286 224 L96 224 Z"
               fill="#F7F4EE"
-              stroke="#141312"
-              strokeOpacity=".14"
             />
             <path
               d="M96 224 L286 224 L286 252 L96 252 Z"
               fill="#FFFFFF"
-              stroke="#141312"
-              strokeOpacity=".14"
             />
             <rect x="96" y="237" width="190" height="5" fill="#F3E45B" />
             <rect x="306" y="104" width="42" height="142" fill="#2238B5" />
@@ -342,7 +334,7 @@ export function StudyShowcases() {
         customAlt={t("visuals.alt3")}
       >
         <motion.div
-          className="visual-frame visual-frame--digital"
+          className="visual-frame visual-frame--digital" aria-hidden="true"
           onHoverStart={() => setPhoneHover(true)}
           onHoverEnd={() => setPhoneHover(false)}
         >

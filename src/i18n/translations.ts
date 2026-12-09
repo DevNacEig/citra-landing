@@ -132,7 +132,7 @@ const es = {
   "modalities.3.foot": "Integral · Consultar",
   "modalities.banner":
     "¿Querés ordenar prioridades antes de invertir? Te ofrecemos una primera charla gratuita de 30 minutos para revisar dónde está tu marca hoy.",
-  "modalities.bannerCta": "Reservar charla gratis",
+  "modalities.bannerCta": "Reservar charla gratis (30 min)",
 
   "about.eyebrow": "• QUIÉNES SOMOS",
   "about.titleBefore": "30 años de experiencia, ahora en el mismo",
@@ -335,7 +335,7 @@ const en: Dict = {
   "modalities.3.foot": "Integrated · On request",
   "modalities.banner":
     "Want to sort out priorities before investing? We offer a free 30-minute intro call to review where your brand stands today.",
-  "modalities.bannerCta": "Book a free call",
+  "modalities.bannerCta": "Book a free call (30 min)",
 
   "about.eyebrow": "• ABOUT US",
   "about.titleBefore": "30 years of experience, now on the same",
@@ -537,7 +537,7 @@ const pt: Dict = {
   "modalities.3.foot": "Integral · Consultar",
   "modalities.banner":
     "Quer organizar prioridades antes de investir? Oferecemos uma primeira conversa gratuita de 30 minutos para revisar onde sua marca está hoje.",
-  "modalities.bannerCta": "Agendar conversa grátis",
+  "modalities.bannerCta": "Agendar conversa grátis (30 min)",
 
   "about.eyebrow": "• QUEM SOMOS",
   "about.titleBefore": "30 anos de experiência, agora na mesma",

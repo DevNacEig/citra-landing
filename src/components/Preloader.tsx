@@ -48,7 +48,7 @@ export function Preloader() {
       {visible && !leaving && (
         <motion.div
           key="preloader"
-          className="fixed inset-0 z-[200] overflow-hidden bg-ink"
+          className="fixed inset-0 z-[200] overflow-hidden"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, transition: { duration: 0.01, delay: 0.46 } }}
           role="status"
